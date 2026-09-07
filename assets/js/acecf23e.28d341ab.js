@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapi_onlyoffice_com=self.webpackChunkapi_onlyoffice_com||[]).push([[81903],{101912:o=>{o.exports=JSON.parse('{"blogBasePath":"/docs-wopi-mandatory-host-note/changelog","blogTitle":"Changelog","authorsListPath":"/docs-wopi-mandatory-host-note/changelog/authors"}')}}]);

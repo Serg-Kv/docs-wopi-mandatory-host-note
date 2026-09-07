@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkapi_onlyoffice_com=self.webpackChunkapi_onlyoffice_com||[]).push([[442681],{114166:o=>{o.exports=JSON.parse('{"metadata":{"permalink":"/docs-wopi-mandatory-host-note/changelog","page":1,"postsPerPage":50,"totalPages":1,"totalCount":50,"blogDescription":"The history of updates and changes to the documentation.","blogTitle":"Changelog"}}')}}]);
